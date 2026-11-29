@@ -80,4 +80,4 @@ My role for this job is help develop the FabCom interactive experience, built sp
 ### App Developer/IT Intern at TDDA
 I worked at TDDA for a year, on their Drug Detection App, the app itself is more a general checklist to help identify if a person is under the influence of drugs or alcohol. The app consisted of checklists, toggling the phone light, and generating a pdf that could be emailed.
 
-The challenging aspects about this job was working on Android and iOS at the same time, switching between to different programming languages and also being the sole developer, where I was in charge of designing, programming, testing and publishing the App.
+The challenging aspects about this job was working on Android and iOS at the same time, switching between two different programming languages and also being the sole developer, where I was in charge of designing, programming, testing and publishing the App.
