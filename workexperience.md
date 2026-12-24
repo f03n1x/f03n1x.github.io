@@ -1,6 +1,7 @@
 ---
 customeditor: jCVudODvoX8
 gameplayvidCV: FALoPKNmubI
+gameplayvidCV2: cDQAdpsfDDQ
 ---
 <br>
 <h2 style="text-align: center;">
@@ -31,6 +32,10 @@ Here is a video showing some very early gameplay footage for the game, mostly ar
 This is a video of a custom editor I made for artifact placement, it was really fun to make, the challenging bit was the preview window.
 
 {% include youtubePlayer.html id=page.gameplayvidCV %}
+
+This is another video of CaraVanguard, showing some of the more complicated aspects I worked on with this game, this was designed around a particular event system in place for specific things (such as Frije's ice clones detonating and Kai spawning a paradoxial clone of himself). It was such a fun thing to work on!
+
+{% include youtubePlayer.html id=page.gameplayvidCV2 %}
 
 ### Lead Programmer at Unlit Games
 
