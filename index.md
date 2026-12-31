@@ -1,5 +1,6 @@
 <br>
 <div class="centerTop">
+{% include new_year.html %}
 <h1>Mark's Website</h1>
 </div>
 
